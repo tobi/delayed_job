@@ -3,13 +3,17 @@ $:.unshift(File.dirname(__FILE__) + '/../../rspec/lib')
 
 require 'rubygems'
 require 'active_record'
-gem 'sqlite3-ruby'
+unless ENV['TRAVIS']
+  gem 'sqlite3-ruby'
+end
 
 require File.dirname(__FILE__) + '/../init'
-require 'spec'
+require 'rspec'
+require 'logger'
   
 ActiveRecord::Base.logger = Logger.new('/tmp/dj.log')
-ActiveRecord::Base.establish_connection(:adapter => 'sqlite3', :database => '/tmp/jobs.sqlite')
+ActiveRecord::Base.establish_connection(:adapter =>  defined?(JRUBY_VERSION) ? 'jdbcsqlite3' : 'sqlite3', :database => '/tmp/jobs.sqlite')   
+
 ActiveRecord::Migration.verbose = false
 ActiveRecord::Base.default_timezone = :utc if Time.zone.nil?
 
