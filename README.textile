@@ -81,8 +81,7 @@ There is also a second way to get jobs in the queue: send_later.
   BatchImporter.new(Shop.find(1)).send_later(:import_massive_csv, massive_csv)
 </code></pre>
 
-This will simply create a @Delayed::PerformableMethod@ job in the jobs table which serializes all the parameters you pass to it. There are some special smarts for active record objects
-which are stored as their text representation and loaded from the database fresh when the job is actually run later.
+This will simply create a @Delayed::PerformableMethod@ job in the jobs table which serializes all the parameters you pass to it. There are some special smarts for active record objects which are stored as their text representation and loaded from the database fresh when the job is actually run later.
                                                                                                                               
                                                                                                                     
 h2. Running the jobs
