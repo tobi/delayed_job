@@ -30,6 +30,8 @@ module Delayed
     cattr_accessor :min_priority, :max_priority
     self.min_priority = nil
     self.max_priority = nil
+    
+    before_save :update_run_at
 
     # When a worker is exiting, make sure we don't have any locked jobs.
     def self.clear_locks!
@@ -254,7 +256,7 @@ module Delayed
 
   protected
 
-    def before_save
+    def update_run_at
       self.run_at ||= self.class.db_time_now
     end
 
