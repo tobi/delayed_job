@@ -8,3 +8,5 @@ group :test, :development do
   gem "jeweler"
   gem 'sqlite3'
 end
+
+gemspec

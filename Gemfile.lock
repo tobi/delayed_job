@@ -1,3 +1,8 @@
+PATH
+  remote: .
+  specs:
+    secondrotation-delayed_job (1.8.0)
+
 GEM
   remote: https://deploy:AKu742Fone@gems.secondrotation.com/
   remote: http://rubygems.org/
@@ -71,4 +76,5 @@ DEPENDENCIES
   activesupport (~> 3.0.8)
   jeweler
   rspec-rails (~> 1.3.4)
+  secondrotation-delayed_job!
   sqlite3
