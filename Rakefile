@@ -1,5 +1,6 @@
 #!/bin/env ruby
 # encoding: utf-8
+require 'psych'
 require 'rubygems'
 require 'rake'
 
