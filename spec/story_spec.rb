@@ -1,4 +1,4 @@
-require File.dirname(__FILE__) + '/database'
+require 'database'
 
 describe "A story" do
 
