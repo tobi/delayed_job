@@ -2,9 +2,19 @@ GEM
   remote: https://deploy:AKu742Fone@gems.secondrotation.com/
   remote: http://rubygems.org/
   specs:
+    activemodel (3.0.20)
+      activesupport (= 3.0.20)
+      builder (~> 2.1.2)
+      i18n (~> 0.5.0)
+    activerecord (3.0.20)
+      activemodel (= 3.0.20)
+      activesupport (= 3.0.20)
+      arel (~> 2.0.10)
+      tzinfo (~> 0.3.23)
     activesupport (3.0.20)
     addressable (2.3.5)
-    builder (3.2.2)
+    arel (2.0.10)
+    builder (2.1.2)
     faraday (0.8.8)
       multipart-post (~> 1.2.0)
     git (1.2.5)
@@ -18,6 +28,7 @@ GEM
     hashie (2.0.5)
     highline (1.6.19)
     httpauth (0.2.0)
+    i18n (0.5.0)
     jeweler (1.8.6)
       builder
       bundler (~> 1.0)
@@ -49,11 +60,13 @@ GEM
     rspec-rails (1.3.4)
       rack (>= 1.0.0)
       rspec (~> 1.3.1)
+    tzinfo (0.3.37)
 
 PLATFORMS
   ruby
 
 DEPENDENCIES
+  activerecord (~> 3.0.8)
   activesupport (~> 3.0.8)
   jeweler
   rspec-rails (~> 1.3.4)
