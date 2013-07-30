@@ -8,10 +8,6 @@ Gem::Specification.new do |s|
   s.description = "Delated_job (or DJ) encapsulates the common pattern of asynchronously executing longer tasks in the background. It is a direct extraction from Shopify where the job table is responsible for a multitude of core taskgem."
   s.authors  = ["Tobias Lütke"]
 
-  # s.bindir = "bin"
-  # s.executables = ["delayed_job"]
-  # s.default_executable = "delayed_job"
-
   s.has_rdoc = false
   s.rdoc_options = ["--main", "README.textile"]
   s.extra_rdoc_files = ["README.textile"]
@@ -38,4 +34,11 @@ Gem::Specification.new do |s|
   ]
   s.require_paths = ["lib"]
   s.executables   = `git ls-files`.split("\n").map{|f| f =~ /^bin\/(.*)/ ? $1 : nil}.compact
+
+  s.add_development_dependency 'rake', '~> 10.1.0'
+  s.add_development_dependency "activesupport", '~> 3.0.8'
+  s.add_development_dependency "activerecord", '~> 3.0.8'
+  s.add_development_dependency "rspec-rails", '~> 1.3.4'
+  s.add_development_dependency 'sqlite3'
+
 end
