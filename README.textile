@@ -18,6 +18,10 @@ The library evolves around a delayed_jobs table which can be created by using:
 <pre><code>
   script/generate delayed_job
 </code></pre>
+Or, when using Rails 3:
+<pre><code>
+  rails generate delayed_job
+</code></pre>
 
 The created table looks as follows: 
 
